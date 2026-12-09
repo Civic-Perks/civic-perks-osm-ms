@@ -1,0 +1,43 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "MS",
+  "name": "MS"
+ },
+ "at": "2026-12-09T21:18:38Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 425,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 425,
+   "bytes": 30315,
+   "south": 16.6999,
+   "north": 17.1388
+  }
+ ],
+ "bytes": 30315,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 78,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 78,
+    "bytes": 5663,
+    "south": 16.6769,
+    "north": 16.7983
+   }
+  ],
+  "bytes": 5663
+ },
+ "repository": "civic-perks-osm-ms",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
